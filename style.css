@@ -1,0 +1,121 @@
+*{
+padding: 0;
+margin: 0;
+
+
+}
+body{
+
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+.container{
+padding: 50px;
+
+
+}
+.section-one{ 
+    background-color: black;
+    color: aliceblue; padding: 10px;
+    
+}
+.section-one__name{
+    background-color: black;
+    color: azure;
+margin-top:10px ;
+font-size: 60px;
+}
+.SECTION-ONE__LINK{
+    background-color: orangered;
+    color: azure;
+    text-decoration: none;
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 5px;
+}
+.section-two,.section-three,.section-four{
+    margin-top: 20px;
+}
+.section-two__desc,.section-three__desc,.section-four__desc{
+    margin-top: 10px;
+}
+.section-four{
+    background-color: black;color: white;
+padding: 20px;
+
+}
+
+.section-four__link a{
+    color: skyblue;
+}
+
+.section-four__final a{
+    color: skyblue;
+}
+.section-two__desc li{
+list-style: none;
+}
+.section-two{
+    background-color: paleturquoise;
+    color: black;
+    padding: 20px;
+    display: inline-block;
+    height:200px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+.section-three{
+    background-color: orangered;
+    color: black;
+    padding: 20px;
+    display: inline-block;
+     height:200px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+.contact-form{
+
+    margin-top: 20px;
+}
+.contact-form__input,.contact-form__textarea,.contact-form__submit{
+
+    margin-top: 10px;
+}
+.contact-form__input{
+padding: 10px;
+border: none;
+border-bottom:solid 
+black 1px;
+
+}
+.contact-form__textarea{
+padding: 10px;
+border: none;
+border:solid 
+black 1px;
+
+}
+.contact-form__submit{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: orangered;
+    color: black;
+    border: none;
+}
+.section-four__contact1{
+background-color: black;
+color: white;
+display: block;
+padding: 10px;
+
+
+
+
+}
