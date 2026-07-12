@@ -1,56 +1,109 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>THOWFIQ</title>
- <link rel="stylesheet" href="style.css">
- <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap" rel="stylesheet">
+  <title>Noor Thowfiq — Web Developer</title>
+  <meta name="description" content="Portfolio of Noor Thowfiq, a web developer and AI enthusiast.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
-  <div class="container">
- <div class="section-one"> 
-  <h1 class="section-one__name">NOOR THOWFIQ</h1>
-  <h2 class="section-one__role">web developer</h2>
 
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header">
+    <a href="index.html" class="header__logo">NT<span class="accent">.</span></a>
+    <nav class="header__nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="FORMS.HTML" class="header__cta">Contact</a>
+    </nav>
+  </header>
 
-<a class="SECTION-ONE__LINK" href="https://provizual.com/" target="_blank">LIMITLESS DEVELOPERS </a></div>
-  <H2 class="SECTION-ONE__HEADING">about</H2>
-  <p class="section-one__about-1">a passionate student with a strong interest in artificial intelligence, technology, and continuous learning. I am dedicated to developing my skills and building a successful career in the field of AI and computer science. </p>
-  <P class="section-one__about-2">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorum quae ex cumque possimus saepe vitae expedita inventore quod placeat. Quibusdam, provident accusantium molestiae dicta laudantium soluta ipsam natus et iure?</P>
-  
-  
-  
-<div class="section-two">
+  <main class="container">
 
-<h2 >what services we provide</h2>
+    <!-- ===== Hero Section ===== -->
+    <section class="hero">
+      <p class="hero__greeting">Hi, I&apos;m</p>
+      <h1 class="hero__name">Noor Thowfiq<span class="accent">.</span></h1>
+      <h2 class="hero__role">Web Developer &amp; AI Enthusiast</h2>
+      <p class="hero__tagline">
+        A passionate student building a career in artificial intelligence
+        and computer science — one project at a time.
+      </p>
+      <div class="hero__buttons">
+        <a href="FORMS.HTML" class="btn btn--primary">Get in touch</a>
+        <a href="https://provizual.com/" target="_blank" rel="noopener" class="btn btn--outline">Limitless Developers</a>
+      </div>
+    </section>
 
-  <ul class="section-two__desc">
-    <li>Artificial Intelligence and Machine Learning Basics</li>
-    <li>Content Writing and Proofreading</li>
-    <li> Presentation Design </li>
-    <li>AI Prompt Writing and Optimization</li>
+    <!-- ===== About Section ===== -->
+    <section class="section" id="about">
+      <h2 class="section__title"><span class="accent">01.</span> About Me</h2>
+      <div class="about">
+        <p class="about__text">
+          I&apos;m a passionate student with a strong interest in artificial
+          intelligence, technology, and continuous learning. I am dedicated to
+          developing my skills and building a successful career in the field
+          of AI and computer science.
+        </p>
+        <p class="about__text">
+          When I&apos;m not coding, I enjoy exploring new AI tools, writing,
+          and learning how technology can solve real-world problems. My goal
+          is to keep growing as a developer and create work that makes an
+          impact.
+        </p>
+      </div>
+    </section>
 
+    <!-- ===== Services Section ===== -->
+    <section class="section" id="services">
+      <h2 class="section__title"><span class="accent">02.</span> What I Do</h2>
+      <div class="services">
+        <article class="card">
+          <span class="card__number">01</span>
+          <h3 class="card__title">AI &amp; Machine Learning Basics</h3>
+          <p class="card__text">Learning and applying the fundamentals of artificial intelligence and machine learning.</p>
+        </article>
+        <article class="card">
+          <span class="card__number">02</span>
+          <h3 class="card__title">Content Writing &amp; Proofreading</h3>
+          <p class="card__text">Clear, well-structured writing and careful proofreading for any kind of content.</p>
+        </article>
+        <article class="card">
+          <span class="card__number">03</span>
+          <h3 class="card__title">Presentation Design</h3>
+          <p class="card__text">Clean and engaging presentations that communicate ideas effectively.</p>
+        </article>
+        <article class="card">
+          <span class="card__number">04</span>
+          <h3 class="card__title">AI Prompt Writing &amp; Optimization</h3>
+          <p class="card__text">Crafting and refining prompts to get the best results from AI tools.</p>
+        </article>
+      </div>
+    </section>
 
-  </ul>
+    <!-- ===== Contact / Footer Section ===== -->
+    <section class="section contact" id="contact">
+      <h2 class="section__title"><span class="accent">03.</span> Let&apos;s Connect</h2>
+      <p class="contact__text">
+        Have a question or want to work together? I&apos;d love to hear from you.
+      </p>
+      <a href="FORMS.HTML" class="btn btn--primary">Contact me</a>
+      <div class="contact__socials">
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </section>
 
+  </main>
 
-</div>
-<div class="section-three">
-<h2 class="section-three__desc">brief about Service</h2>
-<p>Lorem ipsum dolor sit amet.</p>
-</div>
-  <div class="section-four">
-  <h2 class="section-four__desc">my social media accounts</h2>
-<p class="section-four__link" ><a href="instagram.com " target="_blank"> https://thowfiq/instagram.org</a></p>
-  <h3>contact details</h3>
-   <p class="section-four__final"><tr><td ><a href="FORMS.HTML" target="_blank">contact</a></td></tr></p>
-</div>
-
-  </div>
+  <footer class="footer">
+    <p>&copy; 2026 Noor Thowfiq. Built with HTML &amp; CSS.</p>
+  </footer>
 
 </body>
 

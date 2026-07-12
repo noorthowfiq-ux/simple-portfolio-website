@@ -1,121 +1,333 @@
-*{
-padding: 0;
-margin: 0;
-
-
+/* =========================================
+   1. RESET + THEME COLORS (CSS variables)
+   ========================================= */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
-body{
 
+/* All the site colors live here.
+   Change one value and the whole site updates! */
+:root {
+  --bg: #0d0d0d;          /* page background (near black) */
+  --surface: #171717;     /* card background */
+  --text: #f5f0ea;        /* main text (off-white) */
+  --text-muted: #a3a3a3;  /* softer gray text */
+  --accent: #ff4500;      /* orangered - your brand color */
+  --border: #2a2a2a;      /* subtle borders */
+}
+
+html {
+  scroll-behavior: smooth; /* smooth scrolling for #about, #services links */
+  background-color: var(--bg);
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Headings use the serif font for personality */
+h1, h2, h3 {
   font-family: "Young Serif", serif;
   font-weight: 400;
-  font-style: normal;
+  line-height: 1.2;
 }
 
-
-
-
-.container{
-padding: 50px;
-
-
-}
-.section-one{ 
-    background-color: black;
-    color: aliceblue; padding: 10px;
-    
-}
-.section-one__name{
-    background-color: black;
-    color: azure;
-margin-top:10px ;
-font-size: 60px;
-}
-.SECTION-ONE__LINK{
-    background-color: orangered;
-    color: azure;
-    text-decoration: none;
-    padding-left: 5px;
-    padding-right: 5px;
-    margin-top: 5px;
-}
-.section-two,.section-three,.section-four{
-    margin-top: 20px;
-}
-.section-two__desc,.section-three__desc,.section-four__desc{
-    margin-top: 10px;
-}
-.section-four{
-    background-color: black;color: white;
-padding: 20px;
-
+a {
+  color: var(--text);
+  text-decoration: none;
 }
 
-.section-four__link a{
-    color: skyblue;
+.accent {
+  color: var(--accent);
 }
 
-.section-four__final a{
-    color: skyblue;
+/* =========================================
+   2. HEADER / NAVIGATION
+   ========================================= */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px;
 }
-.section-two__desc li{
-list-style: none;
-}
-.section-two{
-    background-color: paleturquoise;
-    color: black;
-    padding: 20px;
-    display: inline-block;
-    height:200px;
-    border-radius: 10px;
-    vertical-align: top;
-}
-.section-three{
-    background-color: orangered;
-    color: black;
-    padding: 20px;
-    display: inline-block;
-     height:200px;
-    border-radius: 10px;
-    vertical-align: top;
-}
-.contact-form{
 
-    margin-top: 20px;
+.header__logo {
+  font-family: "Young Serif", serif;
+  font-size: 24px;
 }
-.contact-form__input,.contact-form__textarea,.contact-form__submit{
 
-    margin-top: 10px;
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
 }
-.contact-form__input{
-padding: 10px;
-border: none;
-border-bottom:solid 
-black 1px;
 
+.header__nav a {
+  color: var(--text-muted);
+  font-size: 15px;
+  transition: color 0.2s;
 }
-.contact-form__textarea{
-padding: 10px;
-border: none;
-border:solid 
-black 1px;
 
+.header__nav a:hover {
+  color: var(--text);
 }
-.contact-form__submit{
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
-    background-color: orangered;
-    color: black;
-    border: none;
+
+/* The contact link in the nav looks like a small button */
+.header__cta {
+  border: 1px solid var(--accent);
+  color: var(--accent) !important;
+  padding: 6px 16px;
+  border-radius: 6px;
 }
-.section-four__contact1{
-background-color: black;
-color: white;
-display: block;
-padding: 10px;
 
+.header__cta:hover {
+  background-color: var(--accent);
+  color: var(--bg) !important;
+}
 
+/* =========================================
+   3. PAGE LAYOUT
+   ========================================= */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
 
+.section {
+  padding: 70px 0;
+  border-top: 1px solid var(--border);
+}
 
+.section__title {
+  font-size: 28px;
+  margin-bottom: 28px;
+}
+
+/* =========================================
+   4. HERO
+   ========================================= */
+.hero {
+  padding: 90px 0;
+}
+
+.hero__greeting {
+  color: var(--accent);
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.hero__name {
+  font-size: 56px;
+  margin-bottom: 8px;
+  text-wrap: balance;
+}
+
+.hero__role {
+  font-size: 24px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.hero__tagline {
+  color: var(--text-muted);
+  max-width: 520px;
+  margin-bottom: 32px;
+  text-wrap: pretty;
+}
+
+.hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* =========================================
+   5. BUTTONS (reused everywhere)
+   ========================================= */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: opacity 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.btn--primary {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.btn--primary:hover {
+  opacity: 0.85;
+}
+
+.btn--outline {
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.btn--outline:hover {
+  border-color: var(--text);
+}
+
+/* =========================================
+   6. ABOUT
+   ========================================= */
+.about__text {
+  color: var(--text-muted);
+  max-width: 640px;
+  margin-bottom: 16px;
+  text-wrap: pretty;
+}
+
+/* =========================================
+   7. SERVICES (card grid)
+   ========================================= */
+.services {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 columns on desktop */
+  gap: 16px;
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 28px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px); /* small lift on hover */
+}
+
+.card__number {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card__title {
+  font-size: 19px;
+  margin: 10px 0 8px;
+}
+
+.card__text {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* =========================================
+   8. CONTACT
+   ========================================= */
+.contact__text {
+  color: var(--text-muted);
+  max-width: 480px;
+  margin-bottom: 24px;
+}
+
+.contact__socials {
+  margin-top: 28px;
+  display: flex;
+  gap: 20px;
+}
+
+.contact__socials a {
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 2px;
+}
+
+.contact__socials a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* =========================================
+   9. FOOTER
+   ========================================= */
+.footer {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 28px 20px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* =========================================
+   10. CONTACT FORM PAGE
+   ========================================= */
+.form-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 32px;
+  max-width: 520px;
+  margin-top: 28px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* Highlight the field you're typing in */
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* =========================================
+   11. MOBILE (screens under 640px)
+   ========================================= */
+@media (max-width: 640px) {
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero__name {
+    font-size: 40px;
+  }
+
+  .services {
+    grid-template-columns: 1fr; /* stack cards in 1 column */
+  }
+
+  .section {
+    padding: 50px 0;
+  }
 }
